@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.wbproj
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+*.swp
